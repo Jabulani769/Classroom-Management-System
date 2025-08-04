@@ -1,0 +1,69 @@
+/classroom-portal/
+│
+├── assets/
+│   ├── css/
+│   │   ├── main.css
+│   │   ├── auth.css
+│   │   ├── dashboard.css
+│   │   └── animations.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── auth.js
+│   │   ├── dashboard.js
+│   │   └── animations.js
+│   └── images/
+│       └── (all images)
+│
+├── includes/
+│   ├── config.php
+│   ├── db.php
+│   ├── header.php
+│   ├── footer.php
+|   ├── header.php
+|   ├── sidebar.php
+│   └── functions.php
+│
+├── uploads/
+│   ├── assignments/
+│   ├── submissions/
+│   └── profiles/
+│
+├── admin/
+│   └── dashboard.php
+|
+├── api/
+│   └── generate_code.php
+│   
+├── teacher/
+│   ├── dashboard.php
+|   ├── announcements.php
+|   ├── create-announcements.php
+|   ├── class.php
+|   ├── classes.php
+|   ├── create-assignment.php
+|   ├── grade-assignment.php
+|   ├── create-class.php
+|   ├── assignments.php
+│   └── view-submissions
+│
+├── student/
+│   ├── dashboard.php
+|   ├── announcements.php
+|   ├── assignments.php
+|   ├── classes.php
+|   ├── join-class.php
+|   ├── my-submissions.php
+|   ├── submit-assignment.php
+│   └── view-announcement.php
+│
+├── auth/
+│   ├── login.php
+│   ├── register.php
+|   ├── process-login.php
+|   ├── register-handler.php
+│   └── reset-password.php
+│
+├── index.php
+├── .htaccess
+└── structure.txt
+

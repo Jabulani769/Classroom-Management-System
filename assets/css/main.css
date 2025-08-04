@@ -1,0 +1,310 @@
+/* Main Container */
+.grading-container {
+    margin-top: 20px;
+    width: 100%;
+    padding: 0 20px;
+    border-radius: 10px;
+    background: rgba(180, 173, 173, 0.192);
+}
+
+/* Header Section */
+.submission-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.student-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary);
+}
+
+.student-info h2 {
+    margin: 0;
+    color: var(--dark);
+    font-size: 1.5rem;
+}
+
+.student-info p {
+    margin: 5px 0;
+    color: var(--gray);
+}
+
+/* Assignment Details */
+.assignment-details {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.assignment-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.due-date {
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-bottom: 10px;
+}
+
+/* Submission Content */
+.submission-content {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.submission-text {
+    white-space: pre-wrap;
+    padding: 15px;
+    background: var(--light);
+    border-radius: 4px;
+    margin: 15px 0;
+    font-family: 'Courier New', monospace;
+}
+
+/* File Preview */
+.file-preview-container {
+    margin: 20px 0;
+}
+
+.file-preview {
+    width: 100%;
+    border: 1px solid var(--light-gray);
+    border-radius: 4px;
+}
+
+/* Grading Form */
+.grading-form {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+}
+
+.grade-input {
+    width: 100px;
+    display: inline-block;
+}
+
+.max-grade {
+    margin-left: 10px;
+    color: var(--gray);
+}
+
+/* Buttons */
+.grade-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.action-btn {
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.action-btn:hover {
+    background: #f5f5f5;
+}
+
+.action-btn.primary {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.action-btn.primary:hover {
+    background: var(--primary-dark);
+}
+
+/* Status Indicators */
+.status-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-submitted {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-late {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Class Module Specific Styles */
+.class-header {
+    position: relative;
+    color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+.class-header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%);
+}
+
+.class-title {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.class-teacher {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.class-description {
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 1;
+    line-height: 1.6;
+}
+
+.class-code {
+    background: rgba(0,0,0,0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-family: monospace;
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+}
+
+.class-sections {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 992px) {
+    .class-sections {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+.section-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 1.5rem;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* Resource Items */
+.resource-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    color: var(--text);
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.resource-item:hover {
+    color: var(--primary);
+}
+
+.resource-item svg {
+    flex-shrink: 0;
+}
+
+.view-all-link {
+    display: block;
+    text-align: right;
+    margin-top: 1rem;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.view-all-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .student-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .grade-actions {
+        flex-wrap: wrap;
+    }
+    
+    .action-btn {
+        width: 100%;
+    }
+}
